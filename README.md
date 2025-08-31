@@ -9,4 +9,4 @@ Projeto em **Python** para registrar e calcular gastos mensais.
 - Mostrar total de todos os gastos  
 
 ## Autora
-Projeto desenvolvido por **Letícia Matos Coelho**.
+Projeto desenvolvido por **Letícia Matos**.
